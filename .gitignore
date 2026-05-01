@@ -1,0 +1,4 @@
+.DS_Store
+**/.DS_Store
+session*/evaluations/*.md
+!session*/evaluations/.gitkeep
