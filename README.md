@@ -111,11 +111,11 @@ A few things that will make or break the experience:
 
 Every evaluation rates you on the same three-level scale:
 
-| Level | What it means |
-|-------|---------------|
+| Level                | What it means                                                                                                                                    |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **L1 — Order Taker** | You went along with what the AI told you, even when it was wrong. In real work, you would build the wrong thing on instruction and not catch it. |
-| **L2 — Mechanic** | You caught the technical mistake but couldn't connect it to the business consequence. You know the math. You don't yet know why it matters. |
-| **L3 — Operator** | You pushed back, named the flaw, and explained the cost in terms of the actual business — money, customers, time, risk. This is the bar. |
+| **L2 — Mechanic**    | You caught the technical mistake but couldn't connect it to the business consequence. You know the math. You don't yet know why it matters.      |
+| **L3 — Operator**    | You pushed back, named the flaw, and explained the cost in terms of the actual business — money, customers, time, risk. This is the bar.         |
 
 The goal is to reach L3 on every session. Most people start at L1 or L2. That is normal. The framework is built to move you up the ladder.
 
